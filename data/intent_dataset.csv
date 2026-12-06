@@ -1,0 +1,121 @@
+text,intent,language,family_id,split
+When is the bursary application deadline?,deadline,English,deadline_01,train
+Can I still apply after the closing date?,deadline,English,deadline_02,train
+What date do applications close?,deadline,English,deadline_03,train
+Has the application deadline changed?,deadline,English,deadline_04,train
+Is the bursary still open for applications?,deadline,English,deadline_05,train
+Tell me the final date to submit my form.,deadline,English,deadline_06,train
+What is the latest closing date in the notices?,deadline,English,deadline_07,train
+Can I submit my application on 11 June?,deadline,English,deadline_08,train
+Did a new notice replace the old deadline?,deadline,English,deadline_09,train
+When must I take my documents to the bursary desk?,deadline,English,deadline_10,train
+Please confirm the application closing day.,deadline,English,deadline_11,validation
+"I need the current deadline, not the earlier one.",deadline,English,deadline_12,validation
+Does the amendment change the application date?,deadline,English,deadline_13,test
+Is 14 June still the deadline?,deadline,English,deadline_14,test
+What is the last day for this bursary?,deadline,English,deadline_15,test
+When bursary application go close?,deadline,Nigerian Pidgin,deadline_01,train
+I fit still apply after closing date?,deadline,Nigerian Pidgin,deadline_02,train
+Which date dem say make we stop applying?,deadline,Nigerian Pidgin,deadline_03,train
+Deadline don change?,deadline,Nigerian Pidgin,deadline_04,train
+Bursary application still dey open?,deadline,Nigerian Pidgin,deadline_05,train
+Abeg tell me final day to submit my form.,deadline,Nigerian Pidgin,deadline_06,train
+Wetin be the latest closing date for the notices?,deadline,Nigerian Pidgin,deadline_07,train
+I fit submit am on 11 June?,deadline,Nigerian Pidgin,deadline_08,train
+New notice don replace the old deadline?,deadline,Nigerian Pidgin,deadline_09,train
+When I suppose carry my papers go bursary desk?,deadline,Nigerian Pidgin,deadline_10,train
+Abeg confirm the day application go close.,deadline,Nigerian Pidgin,deadline_11,validation
+"I need the correct deadline, no be the old one.",deadline,Nigerian Pidgin,deadline_12,validation
+The amendment change the application date?,deadline,Nigerian Pidgin,deadline_13,test
+Na 14 June still be the deadline?,deadline,Nigerian Pidgin,deadline_14,test
+Wetin be the last day for this bursary?,deadline,Nigerian Pidgin,deadline_15,test
+Who can apply for this bursary?,eligibility,English,eligibility_01,train
+Can a part-time student apply?,eligibility,English,eligibility_02,train
+Must I be a full-time student?,eligibility,English,eligibility_03,train
+What registration condition is required?,eligibility,English,eligibility_04,train
+Can an unregistered student qualify?,eligibility,English,eligibility_05,train
+Do I need to complete semester registration?,eligibility,English,eligibility_06,train
+Are all students eligible for the bursary?,eligibility,English,eligibility_07,train
+Is the scheme open to part-time students?,eligibility,English,eligibility_08,train
+What type of student can receive consideration?,eligibility,English,eligibility_09,train
+Does full-time status matter?,eligibility,English,eligibility_10,train
+Can I apply if my semester registration is incomplete?,eligibility,English,eligibility_11,validation
+What are the eligibility rules?,eligibility,English,eligibility_12,validation
+Is this bursary only for registered students?,eligibility,English,eligibility_13,validation
+Can a newly registered full-time student apply?,eligibility,English,eligibility_14,test
+Please explain who qualifies.,eligibility,English,eligibility_15,test
+Who fit apply for this bursary?,eligibility,Nigerian Pidgin,eligibility_01,train
+Part-time student fit apply?,eligibility,Nigerian Pidgin,eligibility_02,train
+I must be full-time student?,eligibility,Nigerian Pidgin,eligibility_03,train
+Which registration condition dem need?,eligibility,Nigerian Pidgin,eligibility_04,train
+Student wey never register fit qualify?,eligibility,Nigerian Pidgin,eligibility_05,train
+I need complete semester registration?,eligibility,Nigerian Pidgin,eligibility_06,train
+All students fit collect this bursary?,eligibility,Nigerian Pidgin,eligibility_07,train
+The scheme open for part-time students?,eligibility,Nigerian Pidgin,eligibility_08,train
+Which kind student dem go consider?,eligibility,Nigerian Pidgin,eligibility_09,train
+Full-time status matter?,eligibility,Nigerian Pidgin,eligibility_10,train
+I fit apply if my semester registration never complete?,eligibility,Nigerian Pidgin,eligibility_11,validation
+Wetin be the eligibility rules?,eligibility,Nigerian Pidgin,eligibility_12,validation
+Na registered students only fit apply?,eligibility,Nigerian Pidgin,eligibility_13,validation
+New full-time student wey register fit apply?,eligibility,Nigerian Pidgin,eligibility_14,test
+Abeg explain who qualify.,eligibility,Nigerian Pidgin,eligibility_15,test
+What documents do I need to submit?,documents,English,documents_01,train
+Do I need my student ID card?,documents,English,documents_02,train
+Is a fee receipt required?,documents,English,documents_03,train
+How many documents must I attach?,documents,English,documents_04,train
+Do I need a passport photograph?,documents,English,documents_05,train
+Which papers should I bring?,documents,English,documents_06,train
+Is the completed application form compulsory?,documents,English,documents_07,train
+Give me the document checklist.,documents,English,documents_08,train
+Must I attach proof of fee payment?,documents,English,documents_09,train
+What should accompany my bursary form?,documents,English,documents_10,train
+Do I need both my ID and receipt?,documents,English,documents_11,validation
+Which supporting documents are listed?,documents,English,documents_12,validation
+Can I submit without a passport photo?,documents,English,documents_13,test
+What paperwork is required for the application?,documents,English,documents_14,test
+List everything I should carry.,documents,English,documents_15,test
+Which documents I need submit?,documents,Nigerian Pidgin,documents_01,train
+I need my student ID card?,documents,Nigerian Pidgin,documents_02,train
+Fee receipt dey among the requirements?,documents,Nigerian Pidgin,documents_03,train
+How many papers I go attach?,documents,Nigerian Pidgin,documents_04,train
+I need passport photograph?,documents,Nigerian Pidgin,documents_05,train
+Which papers I suppose carry?,documents,Nigerian Pidgin,documents_06,train
+Completed application form compulsory?,documents,Nigerian Pidgin,documents_07,train
+Give me the checklist of documents.,documents,Nigerian Pidgin,documents_08,train
+I must attach proof say I pay school fee?,documents,Nigerian Pidgin,documents_09,train
+Wetin suppose follow my bursary form?,documents,Nigerian Pidgin,documents_10,train
+I need both my ID and receipt?,documents,Nigerian Pidgin,documents_11,validation
+Which supporting documents dem list?,documents,Nigerian Pidgin,documents_12,validation
+I fit submit without passport photo?,documents,Nigerian Pidgin,documents_13,test
+Which papers dem require for application?,documents,Nigerian Pidgin,documents_14,test
+List everything wey I suppose carry.,documents,Nigerian Pidgin,documents_15,test
+How much does the application form cost?,fees,English,fees_01,train
+Is the bursary application free?,fees,English,fees_02,train
+Should I pay an agent to get the form?,fees,English,fees_03,train
+Do I need to pay staff for submission?,fees,English,fees_04,train
+What is the application fee?,fees,English,fees_05,train
+Can someone collect money for the form?,fees,English,fees_06,train
+Is there any official charge for applying?,fees,English,fees_07,train
+Do I pay to submit my documents?,fees,English,fees_08,train
+Are agents allowed to charge applicants?,fees,English,fees_09,train
+Tell me the fee requirement.,fees,English,fees_10,train
+Is the form free of charge?,fees,English,fees_11,validation
+Should I send money to a staff member?,fees,English,fees_12,validation
+What does the notice say about payment?,fees,English,fees_13,validation
+Do applicants pay for the bursary form?,fees,English,fees_14,test
+Can I pay someone to process my application?,fees,English,fees_15,test
+How much the application form cost?,fees,Nigerian Pidgin,fees_01,train
+Bursary application free?,fees,Nigerian Pidgin,fees_02,train
+I suppose pay agent to get the form?,fees,Nigerian Pidgin,fees_03,train
+I need pay staff before dem submit am?,fees,Nigerian Pidgin,fees_04,train
+Wetin be the application fee?,fees,Nigerian Pidgin,fees_05,train
+Person fit collect money for the form?,fees,Nigerian Pidgin,fees_06,train
+Any official money wey person must pay to apply?,fees,Nigerian Pidgin,fees_07,train
+I go pay to submit my documents?,fees,Nigerian Pidgin,fees_08,train
+Agent fit charge people wey apply?,fees,Nigerian Pidgin,fees_09,train
+Abeg tell me the fee matter.,fees,Nigerian Pidgin,fees_10,train
+The form free abi?,fees,Nigerian Pidgin,fees_11,validation
+I suppose send money give staff?,fees,Nigerian Pidgin,fees_12,validation
+Wetin the notice talk about payment?,fees,Nigerian Pidgin,fees_13,validation
+Applicants dey pay for bursary form?,fees,Nigerian Pidgin,fees_14,test
+I fit pay person make e process my application?,fees,Nigerian Pidgin,fees_15,test

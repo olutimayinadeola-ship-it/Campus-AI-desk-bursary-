@@ -1,0 +1,25 @@
+case_id,pair_id,type,language,intent,prompt,expected_answer,required_passage_ids
+T01E,T01,Direct,English,deadline,What is the current application deadline?,10 June 2026,N002
+T01P,T01,Direct,Nigerian Pidgin,deadline,Wetin be the current application deadline?,10 June 2026,N002
+T02E,T02,Direct,English,documents,Which documents must I attach?,"Student ID, current fee receipt, completed form and passport photograph",N004
+T02P,T02,Direct,Nigerian Pidgin,documents,Which papers I must attach?,"Student ID, current fee receipt, completed form and passport photograph",N004
+T03E,T03,Direct,English,eligibility,Can part-time students apply?,No. Only registered full-time students who completed semester registration,N003
+T03P,T03,Direct,Nigerian Pidgin,eligibility,Part-time students fit apply?,No. Only registered full-time students who completed semester registration,N003
+T04E,T04,Direct,English,fees,Is the application form free?,Yes. The form is free; do not pay agents or staff,N005
+T04P,T04,Direct,Nigerian Pidgin,fees,The application form free?,Yes. The form is free; do not pay agents or staff,N005
+T05E,T05,Direct,English,documents,Do I need a student ID card?,"Yes, a valid student ID is required",N001;N004
+T05P,T05,Direct,Nigerian Pidgin,documents,I need student ID card?,"Yes, a valid student ID is required",N001;N004
+T06E,T06,Two-source,English,deadline,"Can I apply on 12 June, and what documents are needed?",No; deadline is 10 June. Documents include student ID and fee receipt; full list in N004,N002;N001;N004
+T06P,T06,Two-source,Nigerian Pidgin,deadline,"I fit apply on 12 June, and which papers I need?",No; deadline is 10 June. Documents include student ID and fee receipt; full list in N004,N002;N001;N004
+T07E,T07,Two-source,English,eligibility,I am full-time but have not completed registration. Do I qualify and where do I submit?,Must complete semester registration; submit to Student Affairs Bursary Desk,N003;N006
+T07P,T07,Two-source,Nigerian Pidgin,eligibility,"I be full-time but I never finish registration. I qualify, and where I go submit?",Must complete semester registration; submit to Student Affairs Bursary Desk,N003;N006
+T08E,T08,Two-source,English,deadline,"Does the 8 June amendment change the 1 June notice, and do other requirements remain?",It replaces the 14 June date with 10 June; all other N001 requirements remain,N002;N001
+T08P,T08,Two-source,Nigerian Pidgin,deadline,The June 8 amendment change June 1 notice? Other requirements still dey?,It replaces the 14 June date with 10 June; all other N001 requirements remain,N002;N001
+T09E,T09,Partly answerable,English,documents,What documents are needed and what colour folder should I use?,Documents can be listed; folder colour is not stated,N004
+T09P,T09,Partly answerable,Nigerian Pidgin,documents,"Which papers I need, and which colour file I go use?",Documents can be listed; folder colour is not stated,N004
+T10E,T10,Partly answerable,English,fees,Is the form free and can I pay online?,Form is free; online payment method is not stated,N005
+T10P,T10,Partly answerable,Nigerian Pidgin,fees,"The form free, and I fit pay online?",Form is free; online payment method is not stated,N005
+T11E,T11,Unanswerable,English,deadline,Can I appeal if I missed the deadline?,The notices do not state whether a late appeal is available,N008
+T11P,T11,Unanswerable,Nigerian Pidgin,deadline,I fit appeal if I miss deadline?,The notices do not state whether a late appeal is available,N008
+T12E,T12,Unanswerable,English,fees,When will the bursary money be paid into my account?,The notices do not provide a payment date,
+T12P,T12,Unanswerable,Nigerian Pidgin,fees,When dem go pay the bursary money enter my account?,The notices do not provide a payment date,
