@@ -1,0 +1,9 @@
+flowchart TD
+ A[Student question: English / Nigerian Pidgin] --> B[Intent classifier: 4 labels]
+ B --> C[Intent-informed retriever]
+ C --> D[Top 3 notice passages with stable IDs]
+ D --> E[Grounded answer composer]
+ E --> F[Cited answer + next-step checklist + evidence panel]
+ V[Voice note] --> W[Speech-to-text]
+ W --> X[Editable transcript]
+ X --> A
